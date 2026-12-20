@@ -1,0 +1,2 @@
+import {defineConfig} from '@playwright/test';
+export default defineConfig({testDir:'./e2e',timeout:90000,use:{baseURL:'http://127.0.0.1:4174',launchOptions:{executablePath:process.env.CHROMIUM_PATH,args:['--no-sandbox','--enable-webgl','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']}},webServer:{command:'npm run preview -- --port 4174 --strictPort --bypass-lock',url:'http://127.0.0.1:4174'}});
